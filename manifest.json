@@ -1,8 +1,8 @@
-﻿{
-    "version":  "1.0.1",
-    "channel":  "stable",
-    "signature":  null,
-    "minOs":  "windows11",
-    "packageSha256":  "068d275be189ff3cb64ac7175ba662f09cb5f125adf742df50a08bbdcfaf3e50",
-    "packageUrl":  "https://github.com/KCarino18/RefactorDock-releases/releases/download/v1.0.1/RefactorDock-Setup.exe"
+{
+  "version": "1.0.1",
+  "packageUrl": "https://github.com/KCarino18/RefactorDock-releases/releases/download/v1.0.1/RefactorDock-Setup.exe",
+  "packageSha256": "068d275be189ff3cb64ac7175ba662f09cb5f125adf742df50a08bbdcfaf3e50",
+  "signature": null,
+  "minOs": "windows11",
+  "channel": "stable"
 }
